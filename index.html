@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+  </head>
+
+  <body>
+    <h1>Mini Login System</h1>
+
+    <!-- Login Form -->
+    <form>
+      <label for="email">Email:</label>
+      <input id="email" name="email" type="email" required />
+
+      <br />
+      <br />
+      <label for="password">Password: </label>
+      <input id="password" type="password" type="password" required />
+
+      <br />
+      <div id="error" style="color: darkred; font-size: small; display: none">
+        User not found
+      </div>
+      <br />
+      <button id="submitBtn" type="submit">Login</button>
+    </form>
+  </body>
+
+  <script src="index.js"></script>
+</html>
